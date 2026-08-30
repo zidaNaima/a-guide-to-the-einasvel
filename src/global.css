@@ -298,7 +298,7 @@ html {
         width: 175px
     }
     nav .main {
-        padding: 12px 14px;
+        padding: 12px;
     }
 }
 
@@ -341,6 +341,7 @@ nav .main:hover {
 nav li ul {
     display: none;
     position: absolute;
+    min-width: max-content;
     padding-bottom: 10px;
     background-color: var(--color-secondary);
     box-shadow: 0px 4px 6px -1px rgb(from var(--color-shadow) r g b / 0.2);
@@ -348,6 +349,7 @@ nav li ul {
     z-index: 2;
 
     li a {
+        display: block;
         padding: 0 20px;
         cursor: pointer;
     }

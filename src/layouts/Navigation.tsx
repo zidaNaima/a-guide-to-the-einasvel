@@ -205,7 +205,8 @@ const Navigation = ({ pathname }: NavigationProps) => {
                                         />
                                     }
 
-                                    <ul id={`${r.main.replace(" ", "-")}`} className="sub-nav">
+                                    {/* About Me has a custom buffer for the right page edge */}
+                                    <ul id={`${r.main.replace(" ", "-")}`} className={`sub-nav ${r.main === "About Me" && "right-[18px] lg:right-auto"}`}>
                                         {r.pages &&
                                             r.pages.map(p => (
                                                 <li key={p.name} className="md:mt-2">
