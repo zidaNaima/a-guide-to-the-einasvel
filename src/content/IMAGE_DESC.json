@@ -180,7 +180,7 @@
     {
         "name": "Solar System Planetary Bodies",
         "src": "/solarSystemPlanets.png",
-        "alt": "Twelve main planetary bodies of a solar system shown with various designs and sizes.",
+        "alt": "Fourteen main planetary bodies of a solar system shown with various designs and sizes.",
         "tags": [
             "Galaxy"
         ]
@@ -188,7 +188,15 @@
     {
         "name": "Solar System",
         "src": "/solarSystem.png",
-        "alt": "Solar System with planetary bodies of various sizes and spacing.",
+        "alt": "Solar System with planetary bodies of various spacings.",
+        "tags": [
+            "Galaxy"
+        ]
+    },
+    {
+        "name": "Hot Jupiter",
+        "src": "/hotJup.png",
+        "alt": "Gray-toned gas giant with a lighter stripe throught the middle.",
         "tags": [
             "Galaxy"
         ]
