@@ -61,7 +61,7 @@ const SiteSummary = () => {
                                 src={p.src}
                                 className="w-full h-32 lg:h-68 object-cover"
                             />
-                            <p className="h-8 lg:h-12 content-center w-full text-center bg-off-white text-sm tracking-wide">{p.page}</p>
+                            <p className="h-12 content-center w-full text-center bg-off-white text-sm tracking-wide">{p.page}</p>
                         </div>
                     ))
                 }

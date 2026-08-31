@@ -73,14 +73,14 @@ const CommissionExample = () => {
                     <p className="text-font">Click to see an example</p>
 
                     {CommissionOptions.map((o) => (
-                        <button key={o.name} className="h-12 w-70.5 sm:w-80 md:w-90 bg-off-white border border-font-secondary rounded-full overflow-hidden relative" onClick={() => { handleClick(o) }} >
+                        <button key={o.name} className="h-12 w-68 sm:w-70.5 sm:w-80 md:w-90 bg-off-white border border-font-secondary rounded-full overflow-hidden relative" onClick={() => { handleClick(o) }} >
                             <img
                                 key={o.src}
                                 src={o.src}
                                 className="absolute top-0 -mt-20 size-40 object-cover cursor-pointer z-0"
                             />
 
-                            <div className={`flex justify-end p-2 absolute top-0 right-0 h-full border ${o.name === name ? "w-70 gap-12 bg-tag-green-bg border-2 border-[#80CB46]" : "w-60 gap-6 bg-off-white border-font-secondary"} items-center rounded-full transition-all z-1`}>
+                            <div className={`flex justify-end p-2 absolute top-0 right-0 h-full border ${o.name === name ? "w-65 sm:w-70 gap-8 sm:gap-12 bg-tag-green-bg border-2 border-[#80CB46]" : "w-55 sm:w-60 gap-3 sm:gap-6 bg-off-white border-font-secondary"} items-center rounded-full transition-all z-1`}>
                                 <div className="text-lg">
                                     <p>{o.name} &bull; <span className="font-bold">{o.price}</span></p>
                                 </div>

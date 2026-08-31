@@ -13,9 +13,10 @@ export const SpeciesBuildCard = ({ src, alt, size, weight, lifespan, habitat }: 
     return (
         <>
             <div
-                className="flex lg:block w-full lg:w-60 float-left text-sm bg-light-gray border border-font-secondary md:mr-6 mb-2"
+                className="relative flex flex-col sm:flex-row lg:block w-full lg:w-60 float-left text-sm bg-light-gray border border-font-secondary md:mr-6 mb-2"
             >
-                <img src={src} alt={alt} className="h-40 lg:h-fit" />
+                <img src={src} alt={alt} className="object-cover h-40 opacity-80 sm:opacity-100 lg:h-fit" />
+                <img src={src} alt={alt} className="absolute m-auto left-0 right-0 w-fit h-40 sm:hidden" />
                 <div className="p-3">
                     {size && <p><span className="font-bold">Size: </span>{size}</p>}
                     {weight && <p><span className="font-bold">Weight: </span>{weight}</p>}
