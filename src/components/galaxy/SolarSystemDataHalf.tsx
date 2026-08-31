@@ -10,13 +10,29 @@ interface selectorProps {
     zIndex?: string;
 }
 
-const SolarSystemDataHalf = () => {
-    const [activePlanet, setActivePlanet] = useState("Star");
+const bodySet = [
+    { name: "Star", id: "star" },
+    { name: "Hot Jupiter", id: "hot-jupiter" },
+    { name: "Mk&deg;mih' oh", id: "mkmihoh" },
+    { name: "Rocky", id: "rocky" },
+    { name: "Asteroid Belt", id: "asteroid-belt" },
+    { name: "Gas Giant One", id: "gas-giant-one" },
+];
 
+const SolarSystemDataHalf = () => {
+    const params = new URLSearchParams(window.location.search);
+    const [activePlanet, setActivePlanet] = useState(params.get('body') || "hot-jupiter");
+    
     const handleClick = (planet: string) => {
         setActivePlanet(planet);
+        const url = new URL(window.location.href);
+        url.searchParams.set('body', planet);
+        window.history.pushState({}, '', url.toString());
     }
 
+    // catch invalid bodies
+    if (!bodySet.find(p => p.id === activePlanet)) handleClick("hot-jupiter");
+    
     const PlanetSelector = ({ planet, size, position, isPadded }: selectorProps) => {
         return (
             <button onClick={() => handleClick(planet)} className={`group absolute rounded-full ${size} cursor-pointer ${position} ${isPadded && "px-[1%] -mx-[1%] py-[4%] -my-[4%]"}`}>
@@ -35,7 +51,7 @@ const SolarSystemDataHalf = () => {
 
     const AsteroidBeltSection = ({ position }: { position: string }) => {
         return (
-            <div className={`z-1 absolute top-0 -left-2 rounded-r-[100%] w-1 aspect-[1/10] sm:aspect-[1/15] md:aspect-[1/10] lg:aspect-[1/15] cursor-pointer group-hover:shadow-[0_0_15px_2px_rgba(253,248,241,0.75)] group-hover:bg-off-white/25  ${activePlanet === "Asteroid Belt" && "border-r-2 border-off-white"} ${position}`} />
+            <div className={`z-1 absolute top-0 -left-2 rounded-r-[100%] w-1 aspect-[1/10] sm:aspect-[1/15] md:aspect-[1/10] lg:aspect-[1/15] cursor-pointer group-hover:shadow-[0_0_15px_2px_rgba(253,248,241,0.75)] group-hover:bg-off-white/25  ${activePlanet === "asteroid-belt" && "border-r-2 border-off-white"} ${position}`} />
         )
     }
 
@@ -44,12 +60,12 @@ const SolarSystemDataHalf = () => {
             {/* buttons that overlay solar system image to the left */}
             <div className="absolute aspect-square left-0 top-0 md:bottom-0 w-full md:w-[40%] md:my-auto">
                 <div className="w-full h-full relative">
-                    <OrbitSelector planet="Star" size="w-[2.25%] h-[2.25%]" position="left-[48.75%] mt-[7%] md:mt-[-9.5%]" zIndex="z-2" />
-                    <OrbitSelector planet="Hot Jupiter" size="w-[19%] h-[8.5%]" position="left-[40.25%] mt-[3.75%] md:mt-[-12.75%]" zIndex="z-1" />
-                    <OrbitSelector planet="Mk&deg;mih' oh" size="w-[13.5%] h-[5%]" position="left-[43.25%] mt-[30.75%] md:mt-[14%]" zIndex="z-4" />
-                    <OrbitSelector planet="Rocky" size="w-[24.75%] h-[9%]" position="left-[37.5%] mt-[28.75%] md:mt-[12.25%]" zIndex="z-3" />
-                    <OrbitSelector planet="Asteroid Belt" size="w-[47.75%] h-[17%]" position="left-[26%] mt-[24.75%] md:mt-[8%]" zIndex="z-2" />
-                    <OrbitSelector planet="Gas Giant One" size="w-[94%] h-[33.5%]" position="left-[3%] mt-[16.5%] md:mt-[0]" zIndex="z-1" />
+                    <OrbitSelector planet="star" size="w-[2.25%] h-[2.25%]" position="left-[48.75%] mt-[7%] md:mt-[-9.5%]" zIndex="z-2" />
+                    <OrbitSelector planet="hot-jupiter" size="w-[19%] h-[8.5%]" position="left-[40.25%] mt-[3.75%] md:mt-[-12.75%]" zIndex="z-1" />
+                    <OrbitSelector planet="mkmihoh" size="w-[13.5%] h-[5%]" position="left-[43.25%] mt-[30.75%] md:mt-[14%]" zIndex="z-4" />
+                    <OrbitSelector planet="rocky" size="w-[24.75%] h-[9%]" position="left-[37.5%] mt-[28.75%] md:mt-[12.25%]" zIndex="z-3" />
+                    <OrbitSelector planet="asteroid-belt" size="w-[47.75%] h-[17%]" position="left-[26%] mt-[24.75%] md:mt-[8%]" zIndex="z-2" />
+                    <OrbitSelector planet="gas-giant-one" size="w-[94%] h-[33.5%]" position="left-[3%] mt-[16.5%] md:mt-[0]" zIndex="z-1" />
                 </div>
             </div>
 
@@ -57,7 +73,7 @@ const SolarSystemDataHalf = () => {
                 <div
                     className="font-serif text-4xl sm:text-7xl md:text-4xl lg:text-7xl uppercase mb-4 text-center"
                 >
-                    {activePlanet}
+                    <>{bodySet.find(({name}) => name === activePlanet)}</>
                 </div>
 
                 <div className="overflow-y-auto pr-4">
@@ -65,14 +81,14 @@ const SolarSystemDataHalf = () => {
                         <img src="/solarSystemPlanets.png" alt="Fourteen main planetary bodies of a solar system shown with various designs and sizes." className="w-full object-cover" />
 
                         <div className="absolute top-0 w-full">
-                            <PlanetSelector planet="Star" size="w-[58%]" position="left-[-50%] mt-[-2%]" />
-                            <PlanetSelector planet="Hot Jupiter" size="w-[8.5%]" position="left-[10.2%] mt-[23%]" />
-                            <PlanetSelector planet="Mk&deg;mih' oh" size="w-[3.2%]" position="left-[20.9%] mt-[22.75%]" isPadded />
-                            <PlanetSelector planet="Rocky" size="w-[3.2%]" position="z-2 left-[24.4%] mt-[22.75%]" isPadded />
+                            <PlanetSelector planet="star" size="w-[58%]" position="left-[-50%] mt-[-2%]" />
+                            <PlanetSelector planet="hot-jupiter" size="w-[8.5%]" position="left-[10.2%] mt-[23%]" />
+                            <PlanetSelector planet="mkmihoh" size="w-[3.2%]" position="left-[20.9%] mt-[22.75%]" isPadded />
+                            <PlanetSelector planet="rocky" size="w-[3.2%]" position="z-2 left-[24.4%] mt-[22.75%]" isPadded />
 
                             {/* asteroid belt is unique in shape */}
                             <button
-                                onClick={() => handleClick("Asteroid Belt")}
+                                onClick={() => handleClick("asteroid-belt")}
                                 className="z-1 w-[4%] left-[26.5%] aspect-[1/14] group relative"
                             >
                                 <AsteroidBeltSection position="-rotate-20 -ml-[5%]" />
@@ -84,12 +100,12 @@ const SolarSystemDataHalf = () => {
                                 <AsteroidBeltSection position="rotate-20 mt-[1100%]" />
                             </button>
 
-                            <PlanetSelector planet="Gas Giant One" size="w-[12.5%]" position="left-[32.75%] mt-[21.25%]" />
+                            <PlanetSelector planet="gas-giant-one" size="w-[12.5%]" position="left-[32.75%] mt-[21.25%]" />
                         </div>
                     </section>
 
-                    {activePlanet === "Hot Jupiter" && <HotJupiterData />}
-                    {activePlanet === "Gas Giant One" && <GasGiantOneData />}
+                    {activePlanet === "hot-jupiter" && <HotJupiterData />}
+                    {activePlanet === "gas-giant-one" && <GasGiantOneData />}
                 </div>
             </div>
         </>
