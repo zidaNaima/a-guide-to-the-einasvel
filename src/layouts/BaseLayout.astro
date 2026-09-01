@@ -27,21 +27,6 @@ import Settings from "../components/Settings";
 				location.pathname.includes(tab.getAttribute("href") || "null") &&
 				tab.classList.add("active"),
 		);
-
-		// save current path for page
-		const targetPath = location.pathname;
-		switch (true) {
-			case targetPath.startsWith("/organic-life/"):
-				sessionStorage.setItem("lifePgTab", targetPath.split("#")[0]);
-				break;
-
-			case targetPath.startsWith("/about/"):
-				sessionStorage.setItem("aboutPgTab", targetPath.split("#")[0]);
-				break;
-
-			default:
-				break;
-		}
 	});
 </script>
 

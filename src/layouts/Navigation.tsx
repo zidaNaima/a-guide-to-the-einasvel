@@ -31,10 +31,6 @@ const Navigation = ({ pathname }: NavigationProps) => {
             href: "/galaxy",
             pages: [
                 {
-                    name: "Solar System",
-                    path: "/solar-system"
-                },
-                {
                     name: "Mk°mih'oh",
                     path: "/mk'mih'oh",
                     sections: [
@@ -45,6 +41,36 @@ const Navigation = ({ pathname }: NavigationProps) => {
                         {
                             name: "Calendar",
                             id: "calendar",
+                        }
+                    ]
+                },
+                {
+                    name: "Solar System",
+                    path: "/solar-system",
+                    sections: [
+                        {
+                            name: "Star",
+                            id: "?body=star",
+                        },
+                        {
+                            name: "Hot Jupiter",
+                            id: "?body=hot-jupiter",
+                        },
+                        {
+                            name: "Mk°mih' oh",
+                            id: "?body=mkmihoh",
+                        },
+                        {
+                            name: "Rocky",
+                            id: "?body=rocky",
+                        },
+                        {
+                            name: "Asteroid Belt",
+                            id: "?body=asteroid-belt",
+                        },
+                        {
+                            name: "Gas Giant One",
+                            id: "?body=gas-giant-one",
                         }
                     ]
                 }
@@ -206,7 +232,7 @@ const Navigation = ({ pathname }: NavigationProps) => {
                                     }
 
                                     {/* About Me has a custom buffer for the right page edge */}
-                                    <ul id={`${r.main.replace(" ", "-")}`} className={`sub-nav ${r.main === "About Me" && "right-[18px] lg:right-auto"}`}>
+                                    <ul id={`${r.main.replace(" ", "-")}`} className={`sub-nav ${r.main === "About Me" && "md:right-[18px] lg:right-auto"}`}>
                                         {r.pages &&
                                             r.pages.map(p => (
                                                 <li key={p.name} className="md:mt-2">
@@ -215,7 +241,11 @@ const Navigation = ({ pathname }: NavigationProps) => {
                                                     }
 
                                                     {p.sections && p.sections.map(s => (
-                                                        <a key={s.name} href={`${r.href}${p.path}#${s.id}`} className="sub">{s.name}</a>
+                                                        // href handles both id's and params on galaxy page
+                                                        <a key={s.name}
+                                                            href={`${s.id.startsWith("?") ? r.href + p.path + s.id : r.href + p.path + '#' + s.id}`}
+                                                            className="sub">{s.name}
+                                                        </a>
                                                     ))}
                                                 </li>
                                             ))

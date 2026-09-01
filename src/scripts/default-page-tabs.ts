@@ -1,31 +1,17 @@
 import { navigate } from "astro:transitions/client";
 
-window.addEventListener("load", () => {
-    // declare initial default page routes only on the first load
-    sessionStorage.setItem("aboutPgTab", "/about/naima");
-    sessionStorage.setItem("lifePgTab", "/organic-life/animals");
-    sessionStorage.setItem("galaxyPgTab", "/galaxy/mk'mih'oh");
-    sessionStorage.setItem("langPgTab", "/language/naunohhloh");
-    sessionStorage.setItem("societyPgTab", "/society/enausq'hl");
-}, { once: true });
-
 document.addEventListener("astro:before-preparation", (event) => {
     const targetPath = event.to.pathname;
 
     switch (true) {
-        case (targetPath === "/about"): {
+        case (targetPath === "/galaxy"): {
             // prevent navigation to the targetPath
             event.preventDefault();
             // switch to saved entry page or default entry page
             const newPath =
-                sessionStorage.getItem("aboutPgTab") || "/about/naima";
+                sessionStorage.getItem("galaxyPgTab") || "/galaxy/mk'mih'oh";
             navigate(newPath);
         }
-            break;
-
-        case (targetPath.startsWith("/about/")):
-            // save current path (excluding specific section)
-            sessionStorage.setItem("aboutPgTab", targetPath.split("#")[0]);
             break;
 
         case (targetPath === "/organic-life"): {
@@ -36,20 +22,12 @@ document.addEventListener("astro:before-preparation", (event) => {
         }
             break;
 
-        case (targetPath.startsWith("/organic-life/")):
-            sessionStorage.setItem("lifePgTab", targetPath.split("#")[0]);
-            break;
-
-        case (targetPath === "/galaxy"): {
+        case (targetPath === "/society"): {
             event.preventDefault();
             const newPath =
-                sessionStorage.getItem("galaxyPgTab") || "/galaxy/mk'mih'oh";
+                sessionStorage.getItem("societyPgTab") || "/society/enausq'hl";
             navigate(newPath);
         }
-            break;
-
-        case (targetPath.startsWith("/galaxy/")):
-            sessionStorage.setItem("galaxyPgTab", targetPath.split("#")[0]);
             break;
 
         case (targetPath === "/language"): {
@@ -60,24 +38,57 @@ document.addEventListener("astro:before-preparation", (event) => {
         }
             break;
 
-        case (targetPath.startsWith("/language/")):
-            sessionStorage.setItem("langPgTab", targetPath.split("#")[0]);
-            break;
-
-        case (targetPath === "/society"): {
+        case (targetPath === "/stories"): {
             event.preventDefault();
             const newPath =
-                sessionStorage.getItem("societyPgTab") || "/society/enausq'hl";
+                sessionStorage.getItem("storiesPgTab") || "/stories/nonfiction";
             navigate(newPath);
         }
             break;
 
-        case (targetPath.startsWith("/society/")):
-            sessionStorage.setItem("societyPgTab", targetPath.split("#")[0]);
+        case (targetPath === "/about"): {
+            event.preventDefault();
+            const newPath =
+                sessionStorage.getItem("aboutPgTab") || "/about/naima";
+            navigate(newPath);
+        }
             break;
 
         default:
             break;
     }
+});
 
+document.addEventListener("astro:page-load", () => {
+    const currPath = window.location.pathname;
+
+    switch (true) {
+        case (currPath.startsWith("/galaxy/")):
+            // save current path (excluding specific section)
+            sessionStorage.setItem("galaxyPgTab", currPath.split("#")[0]);
+            break;
+
+        case (currPath.startsWith("/organic-life/")):
+            sessionStorage.setItem("lifePgTab", currPath.split("#")[0]);
+            break;
+
+        case (currPath.startsWith("/society/")):
+            sessionStorage.setItem("societyPgTab", currPath.split("#")[0]);
+            break;
+
+        case (currPath.startsWith("/language/")):
+            sessionStorage.setItem("langPgTab", currPath.split("#")[0]);
+            break;
+
+        case (currPath.startsWith("/stories/")):
+            sessionStorage.setItem("storiesPgTab", currPath.split("#")[0]);
+            break;
+
+        case (currPath.startsWith("/about/")):
+            sessionStorage.setItem("aboutPgTab", currPath.split("#")[0]);
+            break;
+
+        default:
+            break;
+    }
 });
