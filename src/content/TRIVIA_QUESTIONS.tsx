@@ -59,6 +59,29 @@ const TRIVIA_QUESTIONS = [
             }
         ],
         "fact": "It must B option B!"
+    },
+    {
+        "question": "What is the name of the creator of this website?",
+        "hint": "It's the name of the first tab on the About page",
+        "options": [
+            {
+                "text": "Eleanor",
+                "isAnswer": false
+            },
+            {
+                "text": "Naima",
+                "isAnswer": true
+            },
+            {
+                "text": "Gabriel",
+                "isAnswer": false
+            },
+            {
+                "text": "Sariah",
+                "isAnswer": false
+            }
+        ],
+        "fact": <>Naima <i>should</i> be spelled with an umlat over the i (as Na&iuml;ma), but the hospital I was born in didn't have that on their keyboard...</>
     }
 ]
 

@@ -3,6 +3,7 @@ import About from "./index.astro";
 import ContactForm from "../../components/ContactForm";
 
 import { getLastUpdated } from "../../scripts/page-last-updated";
+import { Chrysaora } from "../../components/Constants";
 const pageLastUpdated = getLastUpdated(import.meta.url);
 ---
 
@@ -10,14 +11,18 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
     <div id="contact-me" class="section-header text-font">
         <p>Contact Me</p>
         <hr />
-        <p class="section-desc">I always enjoy a chat!</p>
+        <p class="section-desc underline-link link-on-dark">
+            Questions, comments, feedback, or other gab? I always enjoy a chat!
+            <br>
+            I'm also on Instagram at <Chrysaora/>.
+        </p>
     </div>
 
     <div class="w-full sm:w-100 m-auto">
         <ContactForm
             namePlaceholder="Maukkohd"
-            contactPlaceholder="maukkohd@einasvel.com"
-            messagePlaceholder="De'ih Enausq'/hl/"
+            contactPlaceholder="bluealien12@doogle.com"
+            messagePlaceholder="De' ih q'auq'au/hl/..."
             location="Guide V2 | Contact"
             client:load
         />

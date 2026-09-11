@@ -1,15 +1,16 @@
 import { useRef } from 'react';
 import emailjs from '@emailjs/browser';
+import { Chrysaora } from './Constants';
 
 interface ContactFormProps {
     location: string,
     namePlaceholder: string,
     contactPlaceholder: string,
     messagePlaceholder: string,
-    text?: string
+    commissionText?: boolean
 }
 
-const ContactForm = ({ text, location, namePlaceholder, contactPlaceholder, messagePlaceholder }: ContactFormProps) => {
+const ContactForm = ({ commissionText, location, namePlaceholder, contactPlaceholder, messagePlaceholder }: ContactFormProps) => {
     const form = useRef<HTMLFormElement>(null);
     emailjs.init("xfbPdiVD70qK8vTY3");
     const serviceId = "service_g63duhk";
@@ -62,7 +63,7 @@ const ContactForm = ({ text, location, namePlaceholder, contactPlaceholder, mess
 
     return (
         <form ref={form} onSubmit={sendEmail} className="contact-form flex flex-col self-end text-sm p-6 rounded-[8px]">
-            {text && <p className="mb-6">{text}</p>}
+            {commissionText && <p className="mb-6 underline-link link-on-light">If you're interested, send me a message on here or on Instagram at <Chrysaora /> about what kind of thing you're looking for!</p>}
             <input
                 type="text"
                 name="location"

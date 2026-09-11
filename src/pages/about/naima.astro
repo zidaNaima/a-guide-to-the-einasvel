@@ -3,6 +3,7 @@ import About from "./index.astro";
 import CharacterAccordion from "../../components/about/CharacterAccordion";
 import CommissionExample from "../../components/about/CommissionExample";
 import ContactForm from "../../components/ContactForm";
+import Tag from "../../components/Tag";
 
 import { getLastUpdated } from "../../scripts/page-last-updated";
 const pageLastUpdated = getLastUpdated(import.meta.url);
@@ -12,6 +13,63 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
     <div id="about-the-creator" class="section-header text-font">
         <p>About the Creator</p>
         <hr />
+    </div>
+    <div class="text-font mb-20">
+        <img
+            src="/naima.png"
+            alt="Fullbody drawing of a girl with light brown skin, short hair, and casual clothing next to the Burkina Faso, Canada, and Genderqueer flag."
+            class="float-left w-32.5 h-65 md:w-50 md:h-100 mr-4 mb-2"
+        />
+        <!-- large screen og design -->
+        <div class="hidden md:block float-right ml-4 mb-2">
+            <img
+                src="/ogDesign.png"
+                alt="Drawing of a humanoid creature with long ears, large jewelry, six tails, and a pointed base emerging from a fluffy skirt."
+                class="h-100 mb-2"
+            />
+            <p class="text-center">The Original Einasvel</p>
+        </div>
+
+        <p class="mb-2">Hello, I'm Naima! (He/She)</p>
+        <p class="mb-2">
+            First off, thank you <i>so</i> much for visiting my website! This project
+            means a lot to me and I hope that by sharing it with other people I can
+            inspire a little more passion in the world. I update this site regularly,
+            so feel free to come back later and see if you can find anything new!
+        </p>
+        <p class="mb-2">
+            I'm a Computer Science major in my third year of college, but art
+            has been my passion for as long as I can remember, so a little side
+            project thst combines both was perfect! I'm minoring in Anthropology
+            to learn more about the diverse cultures, languages, and people of
+            the world that fascinate me so much. I'm a big fan of the human
+            species, so I decided I'd make even <i>more</i> people (although I truly
+            believe nothing could be more beautifully designed than the Earth we have
+            already).
+        </p>
+        <!-- small screen og design -->
+        <div class="md:hidden float-right ml-4 mb-2">
+            <img
+                src="/ogDesign.png"
+                alt="Drawing of a humanoid creature with long ears, large jewelry, six tails, and a pointed base emerging from a fluffy skirt."
+                class="h-65 mb-2"
+            />
+            <p class="text-center">The Original Einasvel</p>
+        </div>
+        <p class="mb-2">
+            The original idea of Einasvel came to me slowly. I've always liked
+            the idea of strange blue humanoids with unconventional mannerisms,
+            and I finally found the opportunity to bring them to life as part of
+            an assignment for an art class four years ago. My art teacher had
+            some comments about my design, such as "the hips are too low" and
+            "the pointed feet aren't a great design choice" and I couldn't thank
+            him more for that haha! Shoutout to Mr. Martell.
+        </p>
+        <p>
+            As a closing note, if you ever want to reach out to talk about
+            practically anything, I would love to get to know you.
+        </p>
+        <div class="clear-both"></div>
     </div>
 
     <div id="other-work" class="section-header text-font">
@@ -33,10 +91,10 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
 
         <div class="sm:min-w-90 m-auto mt-6 xl:mt-0">
             <ContactForm
-                text="Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente dolore cumque illum nam?"
+                commissionText
                 namePlaceholder="Maukkohd"
-                contactPlaceholder="maukkohd@einasvel.com"
-                messagePlaceholder="De'ih Enausq'/hl/"
+                contactPlaceholder="bluealien12@doogle.com"
+                messagePlaceholder="De' ih q'auq'au/hl/..."
                 location="Guide V2 | Commissions"
                 client:load
             />

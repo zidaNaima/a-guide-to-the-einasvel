@@ -33,7 +33,7 @@ const CommissionExample = () => {
             <section className="flex flex-col w-full sm:flex-row md:flex-col gap-4 md:w-min">
                 <div className="w-full bg-off-white rounded-[8px] border border-font-secondary p-4">
                     <p>
-                        Drawings, Short Animations, Backgrounds, Sketches. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+                        Comfortable doing drawings, short animations, backgrounds, sketches, and any other style alternatives to those listed
                     </p>
                     <div className="flex justify-center gap-8 mt-3">
                         <div className="flex gap-2">
@@ -115,6 +115,7 @@ const CommissionExample = () => {
                         {name === CommissionOptions[1].name &&
                             <>
                                 <FullScreenImg src="/ehlAngry.png" alt="Angry Oele'in (Ehlaunoh) snarling up at the camera with a hand behind its ear." className="size-20 object-cover rounded-[8px] border border-font-secondary" />
+                                <FullScreenImg src="/entropy.gif" alt="Anthropomorphic Valais Blacknose (Left) and colorful scene-core Bat (Right) taking a selfie with silly expressions. Entropy (Right) belongs to @Valkyrie_Victorious on ArtFight." className="size-20 object-cover rounded-[8px] border border-font-secondary" />
                             </>
                         }
 
@@ -122,7 +123,6 @@ const CommissionExample = () => {
                             <>
                                 <FullScreenImg src="/illith.png" alt="Old male Dwarf (DnD) in ragged clothes with a wand in his belt." className="size-20 object-cover rounded-[8px] border border-font-secondary" />
                                 <FullScreenImg src="/eliRender.png" alt="Mermaid with a driftwood bow and sailfish-skull arrow aims at an off-screen target. Echetteria belongs to @0relli on Instagram, @bagagec on ArtFight." className="size-20 object-cover rounded-[8px] border border-font-secondary" />
-                                <FullScreenImg src="/entropy.gif" alt="Anthropomorphic Valais Blacknose (Left) and colorful scene-core Bat (Right) taking a selfie with silly expressions. Entropy (Right) belongs to @Valkyrie_Victorious on ArtFight." className="size-20 object-cover rounded-[8px] border border-font-secondary" />
                             </>
                         }
                     </div>

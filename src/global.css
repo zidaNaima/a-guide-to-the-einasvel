@@ -103,6 +103,16 @@ html {
         }
     }
 
+    .carousel-arrow {
+        svg {
+            fill: var(--color-shadow);
+        }
+    }
+
+    .carousel-arrow:hover {
+        background-color: var(--color-shadow);
+    }
+
     header {
         box-shadow: 0 4px 6px -1px rgb(from var(--color-shadow) r g b / 0.2); 
     }
@@ -198,6 +208,20 @@ html {
         }
     }
 
+    .acc-bg {
+        display: none;
+    }
+
+    .carousel-arrow {
+        svg {
+            fill: var(--color-font);
+        }
+    }
+
+    .carousel-arrow:hover {
+        background-color: var(--color-font);
+    }
+
     /* below sm */
     @media(max-width: 640px) {
         #tabs-section a {
@@ -230,6 +254,10 @@ html {
     --tag-orange-text-val: #2A1604;
     --tag-green-text-val: #243A0D;
     --tag-blue-text-val: #1A1829;
+
+    .acc-bg {
+        display: none;
+    }
 }
 
 /* Tailwind overrides for changing font size setting */
@@ -274,6 +302,9 @@ html {
     nav .main {
         padding: 12px 20px;
     }
+    #char-accordion {
+        height: 500px;
+    }
     /* nav main item spacing due to settings icon */
     @media(max-width: 820px) {
         nav .main {
@@ -299,6 +330,9 @@ html {
     }
     nav .main {
         padding: 12px;
+    }
+    #char-accordion {
+        height: 560px;
     }
 }
 
@@ -654,7 +688,6 @@ footer a {
 #char-accordion {
     display: flex;
     width: 100%;
-    height: 450px;
     background-color: var(--color-light-gray);
     border: 1px solid var(--color-shadow);
     border-radius: 8px;
@@ -797,16 +830,10 @@ footer a {
     background-color: rgb(from var(--color-light-gray) r g b / 75%);
     cursor: pointer;
     z-index: 2;
-
-    svg {
-        fill: var(--color-shadow);
-    }
 }
 
-/* ONLY shared stylers */
+/* ONLY shared stylers (background color in @theme) */
 .carousel-arrow:hover {
-    background-color: var(--color-shadow);
-
     svg {
         fill: var(--color-light-gray);
     }
@@ -830,6 +857,60 @@ footer a {
 
 .dot.active {
     background-color: var(--color-font-secondary);
+}
+
+/* below lg */
+@media(max-width: 1024px) {
+    #char-accordion {
+        flex-direction: column;
+        height: 800px !important;
+    }
+
+    .acc-item {
+        flex-direction: column;
+        max-height: 55px;
+        max-width: none;
+        border-bottom: 1px solid var(--color-shadow);
+        border-right: none;
+    }
+
+    .acc-item.active {
+        max-height: 100%;
+    }
+
+    .acc-item:last-of-type {
+        border-bottom: none;
+        border-radius: 0 0 7px 7px;
+    }
+
+    .acc-item:first-of-type {
+        border-radius: 7px 7px 0 0;
+    }
+
+    .acc-slide {
+        padding: 16px;
+        overflow-y: auto;
+        overflow-x: hidden;
+        margin-bottom: 12px;
+    }
+
+    .acc-bg {
+        right: 0;
+    }
+
+    .acc-name {
+        min-height: 55px;
+        min-width: none;
+        writing-mode: horizontal-tb;
+
+        img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 55px;
+        }
+    }
 }
 
 /* below md */
@@ -894,56 +975,6 @@ footer a {
 
     .page-title {
         margin-top: 84px;
-    }
-
-    #char-accordion {
-        flex-direction: column;
-        height: 500px;
-    }
-
-    .acc-item {
-        flex-direction: column;
-        max-height: 55px;
-        max-width: none;
-        border-bottom: 1px solid var(--color-shadow);
-        border-right: none;
-    }
-
-    .acc-item.active {
-        max-height: 100%;
-    }
-
-    .acc-item:last-of-type {
-        border-bottom: none;
-        border-radius: 0 0 7px 7px;
-    }
-
-    .acc-item:first-of-type {
-        border-radius: 7px 7px 0 0;
-    }
-
-    .acc-slide {
-        padding: 16px;
-        overflow-y: auto;
-        overflow-x: hidden;
-    }
-
-    .acc-bg {
-        right: 0;
-    }
-
-    .acc-name {
-        min-height: 55px;
-        min-width: none;
-        writing-mode: horizontal-tb;
-
-        img {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 55px;
-        }
     }
 }
 

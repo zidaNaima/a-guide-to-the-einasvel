@@ -200,5 +200,69 @@
         "tags": [
             "Galaxy"
         ]
+    },
+    {
+        "name": "Maukkohd",
+        "src": "/maukkohdHead.png",
+        "alt": "Headshot of a woman with dark skin, wide eyes, and blue locs, facial hair, and makeup.",
+        "tags": [
+            "About Me"
+        ]
+    },
+    {
+        "name": "Maukkohd Collage",
+        "src": "/maukkohd.png",
+        "alt": "Collage of Maukkohd facing in various directions.",
+        "tags": [
+            "About Me"
+        ]
+    },
+    {
+        "name": "Hubert",
+        "src": "/hubert.png",
+        "alt": "Character sheet for a man with messy brown hair, droopy eyes, and a pimply face with strong colorful undertones.",
+        "tags": [
+            "About Me"
+        ]
+    },
+    {
+        "name": "The First Einasvel",
+        "src": "/ogDesign.png",
+        "alt": "Drawing of a humanoid creature with long ears, large jewelry, six tails, and a pointed base emerging from a fluffy skirt.",
+        "tags": [
+            "About Me"
+        ]
+    },
+    {
+        "name": "Naima (Hey, that's MY name...)",
+        "src": "/naima.png",
+        "alt": "Fullbody drawing of a girl with light brown skin, short hair, and casual clothing next to the Burkina Faso, Canada, and Genderqueer flag.",
+        "tags": [
+            "About Me"
+        ]
+    },
+    {
+        "name": "Leo-walking",
+        "src": "/leowalkin.gif",
+        "alt": "Fullbody sketch animation of a Harengon happily walking at a fast speed and carrying a shoulder bag.",
+        "tags": [
+            "About Me"
+        ]
+    },
+    {
+        "name": "Fancy Finish",
+        "src": "/handstand.png",
+        "alt": "DnD scene showing a Harengon Rogue doing a handstand atop a sword that's lodged into the forehead of a Demon.",
+        "tags": [
+            "About Me"
+        ]
+    },
+    {
+        "name": "Tobias Walk Cycle",
+        "src": "/tobiasWalk.gif",
+        "alt": "Grainy animation of a man with scrap-parts prosthetic arms wearing only jeans walking slowly with a slouch.",
+        "tags": [
+            "About Me"
+        ]
     }
 ]
