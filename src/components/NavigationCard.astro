@@ -2,16 +2,16 @@
 import Tag from "../components/Tag";
 ---
 <section
-    class="hidden lg:flex flex-col bg-off-white h-fit pt-4 pb-10 px-4 w-65 sticky top-8 text-sm shadow-md shadow-shadow"
+    class="lg:flex flex-col bg-off-white h-fit max-h-[95vh] pt-4 pb-4 lg:pb-10 pl-4 pr-2 mb-10 lg:mb-0 lg:w-70 lg:sticky top-8 text-sm shadow-md shadow-shadow"
 >
-    <div class="hover-underline-link">
+    <div class="nav-card-items hover-underline-link overflow-y-auto flex flex-col flex-wrap gap-x-3 h-55 lg:h-auto lg:block pr-2">
         <slot />
     </div>
 
-    <div id="collapse" class="mt-6 mb-3 cursor-pointer">
+    <div id="collapse" class="hidden lg:block mt-6 mb-3 pr-2 cursor-pointer">
         <Tag content="Collapse All" />
     </div>
-    <div id="expand" class="cursor-pointer">
+    <div id="expand" class="hidden lg:block cursor-pointer pr-2">
         <Tag content="Expand All" color="gray" />
     </div>
 </section>

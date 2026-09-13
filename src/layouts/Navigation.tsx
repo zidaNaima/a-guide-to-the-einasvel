@@ -105,8 +105,20 @@ const Navigation = ({ pathname }: NavigationProps) => {
                     path: "/enausq'hl",
                     sections: [
                         {
-                            name: "Forms of Self Expression",
-                            id: "self-expression",
+                            name: "The Individual Experience",
+                            id: "individual-experience",
+                        },
+                        {
+                            name: "Culture",
+                            id: "culture",
+                        },
+                        {
+                            name: "Law, Conflict, and Punishment",
+                            id: "law-conflict-punishment",
+                        },
+                        {
+                            name: "Economy",
+                            id: "economy",
                         }
                     ]
                 }

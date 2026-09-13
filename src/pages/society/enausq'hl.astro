@@ -1,7 +1,10 @@
 ---
 import Society from "./index.astro";
 import NavigationCard from "../../components/NavigationCard.astro";
-import SelfExpression from "../../components/society/SelfExpression.astro";
+import Culture from "../../components/society/Culture.astro";
+import Individual from "../../components/society/Individual.astro";
+import Law from "../../components/society/Law.astro";
+import Economy from "../../components/society/Economy.astro";
 
 import { getLastUpdated } from "../../scripts/page-last-updated";
 const pageLastUpdated = getLastUpdated(import.meta.url);
@@ -10,20 +13,79 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
 <script src="../../scripts/collapse-section.ts"></script>
 
 <Society title="Enausq'/hl/" pageLastUpdated={pageLastUpdated}>
-    <div class="flex flex-row-reverse justify-between gap-15">
+    <div class="lg:flex flex-row-reverse justify-between gap-15">
         <!-- navigation card -->
         <NavigationCard>
-            <a href="#self-expression" class="font-bold">
-                Forms of Self Expression
-            </a>
-            <div class="leading-5 ml-4 mb-4 flex flex-col">
-                <a href="#hair">The Significance of Hair</a>
-                <a href="#body-language">Body Language</a>
+            <!-- <div>
+                <a href="#self-expression">
+                    Forms of Self Expression
+                </a>
+                <div>
+                    <a href="#hair">The Significance of Hair</a>
+                    <a href="#body-language">Body Language</a>
+                </div>
+            </div> -->
+            <div>
+                <a href="#individual-experience">The Individual Experience</a>
+                <div>
+                    <!-- <a href="">Identity</a> -->
+                    <a href="#self-expression">Forms of Self Expression</a>
+                    <a href="#courting">Attractive Features and Courting</a>
+                </div>
+            </div>
+            <!-- <div>
+                <a href="">Social Structure</a>
+                <div>
+                    <a href="">Social Structure</a>
+                    <a href="">Family Structures</a>
+                    <a href="">Roles</a>
+                </div>
+            </div> -->
+            <div>
+                <a href="#culture">Culture</a>
+                <div>
+                    <a href="#hair">The Significance of Hair</a>
+                    <!-- <a href="">Religion and Ritual</a> -->
+                    <a href="#names-and-titles">Names and Titles</a>
+                    <a href="#physical-gestures">Physical Gestures</a>
+                    <a href="#death-practices">Death Practices</a>
+                    <!-- <a href="">Ethics</a> -->
+                </div>
+            </div>
+            <div>
+                <a href="#law-conflict-punishment">Law, Conflict, and Punishment</a>
+                <div>
+                    <a href="#punishment">Forms of Punishment</a>
+                </div>
+            </div>
+            <!-- <div>
+                <a href="">Art and Storytelling</a>
+            </div> -->
+            <!-- <div>
+                <a href="">Artificial Creations</a>
+                <div>
+                    <a href="">Tools and Weaponry</a>
+                    <a href="">Structures</a>
+                    <a href="">Clothing</a>
+                    <a href="">Other Items</a>
+                </div>
+            </div> -->
+            <div>
+                <a href="#economy">Economy</a>
+                <div>
+                    <!-- <a href="">Production</a> -->
+                    <a href="#exchange">Exchange</a>
+                </div>
             </div>
         </NavigationCard>
 
-        <section class="w-full text-font underline-link link-on-dark">
-            <SelfExpression />
+        <section
+            class="flex flex-col gap-20 w-full text-font underline-link link-on-dark"
+        >
+            <Individual />
+            <Culture />
+            <Law />
+            <Economy />
         </section>
     </div>
 </Society>
