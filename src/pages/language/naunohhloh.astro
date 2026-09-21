@@ -2,6 +2,10 @@
 import Language from "./index.astro";
 import NavigationCard from "../../components/NavigationCard.astro";
 import Phonology from "../../components/language/Phonology.astro";
+import Morphology from "../../components/language/Morphology.astro";
+import Syntax from "../../components/language/Syntax.astro";
+import Writing from "../../components/language/Writing.astro";
+import Numeral from "../../components/language/Numeral.astro";
 
 import { getLastUpdated } from "../../scripts/page-last-updated";
 const pageLastUpdated = getLastUpdated(import.meta.url);
@@ -13,15 +17,51 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
     <div class="lg:flex flex-row-reverse justify-between gap-15">
         <!-- navigation card -->
         <NavigationCard>
-            <a href="#phonology" class="font-bold"> Phonology </a>
-            <div class="leading-5 ml-4 mb-4 flex flex-col">
-                <a href="#consonants">Consonants</a>
-                <a href="#vowels">Vowels</a>
+            <div>
+                <a href="#phonology" class="font-bold">Phonology</a>
+                <div>
+                    <a href="#consonants">Consonants</a>
+                    <a href="#vowels">Vowels</a>
+                    <!-- also sound rules, stress&intonation -->
+                </div>
             </div>
+            <div>
+                <a href="#morphology" class="font-bold">Morphology</a>
+                <div>
+                    <a href="#conjugation">Conjugation</a>
+                    <a href="#combinations">Multi-Word Combinations</a>
+                </div>
+            </div>
+            <div>
+                <a href="#syntax" class="font-bold">Syntax</a>
+                <div>
+                    <a href="#sov-sequencing">Subject, Object, Verb Sequencing</a>
+                </div>
+            </div>
+            <div>
+                <a href="#writing-system" class="font-bold">Writing System</a>
+                <div>
+                    <a href="#alphabet-evolution">Alphabet Evolution</a>
+                </div>
+            </div>
+            <div>
+                <a href="#numeral-system" class="font-bold">Numeral System</a>
+                <div>
+                    <a href="#digits">Digits</a>
+                </div>
+            </div>
+            <!-- historical linguistics -->
+            <!-- semantics and pragmatics -->
         </NavigationCard>
 
-        <section class="flex flex-col gap-20 w-full text-font underline-link link-on-dark">
+        <section
+            class="flex flex-col gap-20 w-full text-font underline-link link-on-dark"
+        >
             <Phonology />
+            <Morphology />
+            <Syntax />
+            <Writing />
+            <Numeral />
         </section>
     </div>
 </Language>

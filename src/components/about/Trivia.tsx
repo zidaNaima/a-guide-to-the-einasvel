@@ -68,7 +68,7 @@ const Trivia = () => {
     return (
         <>
             <section className="flex flex-col self-end text-sm p-6 bg-off-white rounded-[8px]">
-                <div className=" w-full max-w-250 m-auto">
+                <div className=" w-full max-w-250 m-auto link-on-light underline-link">
 
                     {!gameOver ?
                         <>
@@ -81,12 +81,12 @@ const Trivia = () => {
                             </div>
 
                             {isHintOn &&
-                                <p className="link-on-light underline-link">Hint: {question.hint}</p>
+                                <p>Hint: {question.hint}</p>
                             }
 
                             <ul className="flex flex-col gap-2 mt-6 mb-4">
                                 {question.options.map((o, i) =>
-                                    <button key={o.text} onClick={() => handleAnswer(o)} className={`${isAnswered && "pointer-events-none"}`}>
+                                    <button key={i} onClick={() => handleAnswer(o)} className={`${isAnswered && "pointer-events-none"}`}>
                                         <Tag
                                             content={o.text}
                                             color={currTheme === "throwback" ? "gray" : (i % 2 === 0 ? "blue" : "teal")}

@@ -1,82 +1,448 @@
 ---
 import Collapse from "../Collapse";
+import AudioButton from "../AudioButton";
+import { LatinK } from "../Constants";
 ---
 
-<div id="phonology" class="section-header">
-    <p>Phonology</p>
-    <hr />
-</div>
-
-<section id="consonants" class="mb-4">
-    <Collapse name="Consonants" />
-
-    <div class="flex flex-col md:flex-row gap-6">
-        <div>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aut culpa
-            ullam sed facere commodi <a href="">link to another site here</a> saepe
-            animi nisi. Corrupti, quidem excepturi.
-        </div>
-
-        <div class="info-table overflow-auto md:overflow-visible md:scrollbar-hidden">
-            <p class="text-lg font-bold">Naunoh/hl/oh Consonants</p>
-            <p class="text-xs font-bold">
-                Some sounds not found in the English language
-            </p>
-            <div class="text-xs underline-link link-on-light">
-                <a href="">(IPA on wikipedia)</a>
-            </div>
-            <table>
-                <colgroup>
-                    <col class="bg-dark-gray" />
-                    <col class="bg-dark-gray" />
-                    <col class="bg-dark-gray/70" />
-                </colgroup>
-                <tr class="text-sm">
-                    <th colspan="2">Place</th>
-                    <th>Manner</th>
-                    <th>Symbol</th>
-                    <th>Sound</th>
-                    <th>Word</th>
-                    <th>IPA</th>
-                    <th>Listen</th>
-                </tr>
-                <tr>
-                    <td class="write-vertical text-sm" rowspan="2">Labial</td>
-                    <td class="write-vertical text-sm" rowspan="2">Labio-dental</td>
-                    <td class="write-vertical text-sm" rowspan="2">Nasal</td>
-                    <td>(_)</td>
-                    <td>s</td>
-                    <td>sun</td>
-                    <td>s</td>
-                    <td>)))</td>
-                </tr>
-                <tr>
-                    <td>(_)</td>
-                    <td>ey (e + ih)</td>
-                    <td>mouse</td>
-                    <td>o / ou</td>
-                    <td>)))</td>
-                </tr>
-            </table>
-
-            <div class="text-xs">
-                <p>
-                    1. Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                    Maxime error suscipit vero id expedita magnam!
-                </p>
-                <p>
-                    2. Lorem ipsum dolor sit amet consectetur, adipisicing elit.
-                    Nam, quidem.
-                </p>
-            </div>
-        </div>
+<section>
+    <div id="phonology" class="section-header">
+        <p>Phonology</p>
+        <hr />
     </div>
-</section>
 
-<section id="vowels" class="mb-4">
-    <Collapse name="Vowels" />
-    <div>
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aut culpa
-        ullam sed facere commodi saepe animi nisi. Corrupti, quidem excepturi.
-    </div>
+    <section id="consonants">
+        <Collapse name="Consonants" />
+
+        <div class="flex flex-col md:block gap-6">
+            <div
+                class="info-table info-table-no-wrap overflow-auto md:overflow-visible md:scrollbar-hidden md:float-right md:ml-4 md:mb-2"
+            >
+                <p class="text-lg font-bold mb-1 -mt-1">Pulmonic Consonants</p>
+                <table>
+                    <colgroup>
+                        <col class="bg-dark-gray" />
+                        <col class="bg-dark-gray" />
+                        <col class="bg-dark-gray/70" />
+                    </colgroup>
+                    <tr class="text-sm">
+                        <th colspan="2">Place</th>
+                        <th>Manner</th>
+                        <th>Symbol</th>
+                        <th>Romanization</th>
+                        <th>IPA<sup>1</sup></th>
+                        <th>Listen</th>
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left" rowspan="2">Labial</td>
+                        <td class="font-sm text-left" rowspan="2">Bilabial</td>
+                        <td class="font-sm text-left">Nasal</td>
+                        <td class="naunohlo">m</td>
+                        <td>m</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Voiced_bilabial_nasal"
+                                >m</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/m.ogg" /></td>
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left" rowspan="2">Plosive</td>
+                        <td class="naunohlo">p</td>
+                        <td>p</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Voiceless_bilabial_plosive"
+                                >p</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/p.ogg" /></td>
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left" rowspan="5">Coronal</td>
+                        <td class="font-sm text-left">Dental</td>
+                        <td class="naunohlo">t</td>
+                        <td>dt</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Voiceless_dental_and_alveolar_plosives"
+                                >t&#810;</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/dt.ogg" /></td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left" rowspan="4">Alveolar</td>
+                        <td class="font-sm text-left">Nasal</td>
+                        <td class="naunohlo">n</td>
+                        <td>n</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Voiced_dental_and_alveolar_nasals"
+                                >n</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/n.ogg" /></td>
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left h-min"
+                            >Siblant fricative</td
+                        >
+                        <td class="naunohlo">s</td>
+                        <td>s</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Voiceless_alveolar_fricative"
+                                >s</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/s.ogg" /></td>
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left h-min"
+                            >Lateral fricative</td
+                        >
+                        <td class="naunohlo">h</td>
+                        <td>hl</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Voiceless_dental_and_alveolar_lateral_fricatives"
+                                >&#620;</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/hl.ogg" /></td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left h-min">Lateral flap</td>
+                        <td class="naunohlo">r</td>
+                        <td>rl</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Voiced_alveolar_lateral_flap"
+                                >&#634;</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/rl.ogg" /></td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left">Laryngeal</td>
+                        <td class="font-sm text-left">Glottal</td>
+                        <td class="font-sm text-left">Plosive</td>
+                        <td class="naunohlo">'</td>
+                        <td>'&#9141;</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Glottal_stop"
+                                >&#660;</a
+                            ></td
+                        >
+                        <td>N/A</td>
+                    </tr>
+                </table>
+
+                <ol>
+                    <li>
+                        <a
+                            target="_blank"
+                            href="https://en.wikipedia.org/wiki/International_Phonetic_Alphabet"
+                            >International Phonetic Alphabet</a
+                        >
+                    </li>
+                </ol>
+            </div>
+
+            <div>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aut
+                culpa ullam sed facere commodi <a target="_blank" href=""
+                    >link to another site here</a
+                > saepe animi nisi. Corrupti, quidem excepturi.
+            </div>
+
+            <div class="clear-both"></div>
+
+            <div
+                class="info-table info-table-no-wrap overflow-auto md:overflow-visible md:scrollbar-hidden md:float-left md:mr-4 md:mb-2 mt-4"
+            >
+                <p class="text-lg font-bold mb-1 -mt-1">
+                    Non-pulmonic Consonants
+                </p>
+                <table>
+                    <colgroup>
+                        <col class="bg-dark-gray" />
+                        <col class="bg-dark-gray/70" />
+                        <col class="bg-dark-gray/70" />
+                    </colgroup>
+                    <tr class="text-sm">
+                        <th>Place</th>
+                        <th colspan="2">Manner</th>
+                        <th>Symbol</th>
+                        <th>Romanization</th>
+                        <th>IPA<sup>1</sup></th>
+                        <th>Listen</th>
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left" rowspan="2">Bilabial</td>
+                        <td class="font-sm text-left" rowspan="3">Click</td>
+                        <td class="font-sm text-left">Nasal Velar</td>
+                        <td class="naunohlo">g</td>
+                        <td>ng</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Nasal_bilabial_click"
+                                >&#331;&#664;</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/ng.ogg" /></td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left">Unvoiced</td>
+                        <td class="naunohlo">*</td>
+                        <td>&#10034;</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Bilabial_click"
+                                >&#664;&#805;<sup>2</sup></a
+                            ></td
+                        >
+                        <td
+                            ><AudioButton
+                                client:load
+                                file="/audio/pop.ogg"
+                            /></td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left">Alevolar</td>
+                        <td class="font-sm text-left">Tenuis Lateral Velar</td>
+                        <td class="naunohlo">!</td>
+                        <td>k!</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Tenuis_lateral_click"
+                                >k&#449;</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/k!.ogg" /></td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left">Bidental</td>
+                        <td class="font-sm text-left" colspan="2">Percussive</td
+                        >
+                        <td class="naunohlo">k</td>
+                        <td><LatinK /></td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Bidental_consonant"
+                                >&#685;<sup>3</sup></a
+                            ></td
+                        >
+                        <td
+                            ><AudioButton
+                                client:load
+                                file="/audio/latink.ogg"
+                            /></td
+                        >
+                    </tr>
+                </table>
+
+                <ol>
+                    <li>
+                        <a
+                            target="_blank"
+                            href="https://en.wikipedia.org/wiki/International_Phonetic_Alphabet"
+                            >International Phonetic Alphabet</a
+                        >
+                    </li>
+                    <li>
+                        The unvoiced bilabial click is not part of the official
+                        IPA chart
+                    </li>
+                    <li>
+                        The bidental percussive can be found in the <a
+                            target="_blank"
+                            href="https://en.wikipedia.org/wiki/Extensions_to_the_International_Phonetic_Alphabet"
+                            >Extensions to the International Phonetic Alphabet
+                            for Disordered Speech</a
+                        >
+                    </li>
+                </ol>
+            </div>
+
+            <div class="mt-4">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aut
+                culpa ullam sed facere commodi <a target="_blank" href=""
+                    >link to another site here</a
+                > saepe animi nisi. Corrupti, quidem excepturi.
+            </div>
+
+            <div class="clear-both"></div>
+        </div>
+    </section>
+
+    <section id="vowels">
+        <Collapse name="Vowels" />
+
+        <div class="flex flex-col md:flex-row gap-6">
+            <div>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aut
+                culpa ullam sed facere commodi <a target="_blank" href=""
+                    >link to another site here</a
+                > saepe animi nisi. Corrupti, quidem excepturi.
+            </div>
+
+            <div
+                class="info-table info-table-no-wrap overflow-auto md:overflow-visible md:scrollbar-hidden"
+            >
+                <!-- TODO: front central back refers to tongues horizontal position, close mid open refers to its vertical position -->
+                <table>
+                    <colgroup>
+                        <col class="bg-dark-gray" />
+                        <col class="bg-dark-gray" />
+                        <col class="bg-dark-gray/70" />
+                    </colgroup>
+                    <tr class="text-sm">
+                        <th colspan="2">Tongue</th>
+                        <th>Lips</th>
+                        <th>Symbol</th>
+                        <th>Romanization</th>
+                        <th>IPA<sup>1</sup></th>
+                        <th>Listen</th>
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left">Front</td>
+                        <td class="font-sm text-left">High</td>
+                        <td class="font-sm text-left">Unrounded</td>
+                        <td class="naunohlo">e</td>
+                        <td>e</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Close_front_unrounded_vowel"
+                                >i</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/e.ogg" /></td>
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left">Near-Front</td>
+                        <td class="font-sm text-left">Near-High</td>
+                        <td class="font-sm text-left">Unrounded</td>
+                        <td class="naunohlo">i</td>
+                        <td>ih</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Near-close_near-front_unrounded_vowel"
+                                >&#618;</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/ih.ogg" /></td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left" rowspan="5">Back</td>
+                        <td class="font-sm text-left">High</td>
+                        <td class="font-sm text-left">Rounded</td>
+                        <td class="naunohlo">O</td>
+                        <td>oo</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Close_back_rounded_vowel"
+                                >u</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/oo.ogg" /></td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left">High-Mid</td>
+                        <td class="font-sm text-left">Rounded</td>
+                        <td class="naunohlo">o</td>
+                        <td>o</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Close-mid_back_rounded_vowel"
+                                >o</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/o.ogg" /></td>
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left">Mid</td>
+                        <td class="font-sm text-left">Unrounded</td>
+                        <td class="naunohlo">y</td>
+                        <td>yw</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Mid_back_unrounded_vowel"
+                                >&#612;&#798;</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/yw.ogg" /></td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left">Low-Mid</td>
+                        <td class="font-sm text-left">Unrounded</td>
+                        <td class="naunohlo">u</td>
+                        <td>uh</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Open-mid_back_unrounded_vowel"
+                                >&#652;</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/uh.ogg" /></td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="font-sm text-left">Low-Mid</td>
+                        <td class="font-sm text-left">Rounded</td>
+                        <td class="naunohlo">a</td>
+                        <td>au</td>
+                        <td
+                            ><a
+                                target="_blank"
+                                href="https://en.wikipedia.org/wiki/Open-mid_back_rounded_vowel"
+                                >&#596;</a
+                            ></td
+                        >
+                        <td><AudioButton client:load file="/audio/au.ogg" /></td
+                        >
+                    </tr>
+                </table>
+
+                <ol>
+                    <li>
+                        <a
+                            target="_blank"
+                            href="https://en.wikipedia.org/wiki/International_Phonetic_Alphabet"
+                            >International Phonetic Alphabet</a
+                        >
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </section>
 </section>

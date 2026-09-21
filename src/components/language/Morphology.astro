@@ -1,0 +1,117 @@
+---
+import Collapse from "../Collapse";
+---
+
+<section>
+    <div id="morphology" class="section-header">
+        <p>Morphology</p>
+        <hr />
+    </div>
+
+    <section id="conjugation">
+        <Collapse name="Conjugation" />
+
+        <div class="flex flex-col md:block gap-6">
+            <div class="info-table overflow-auto mb-2">
+                <p class="text-lg font-bold mb-1 -mt-1">Bound Morphemes</p>
+                <table>
+                    <tr class="text-sm bg-dark-gray">
+                        <th>Morpheme</th>
+                        <th>Meaning</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td>-ohl</td>
+                        <td>One who does</td>
+                        <td
+                            >ohmihd<span class="underline">ohl</span> (hunter)</td
+                        >
+                    </tr>
+                    <tr>
+                        <td>-en</td>
+                        <td>A thing that does</td>
+                        <td>k!oouh<span class="underline">en</span> (eyes)</td>
+                    </tr>
+                    <tr>
+                        <td>-oo</td>
+                        <td>A more minor form of an emotion</td>
+                        <td
+                            >sihdtuhk!ihmuh<span class="underline">oo</span> (dislike)</td
+                        >
+                    </tr>
+                    <!-- TODO: bottom row in old conjugation table and confirm "oo" -->
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="combinations">
+        <Collapse name="Multi-Word Combinations" />
+
+        <div class="flex flex-col md:block gap-6">
+            <div class="info-table overflow-auto mb-6">
+                <p class="text-lg font-bold mb-1 -mt-1">Compound Words</p>
+                <table>
+                    <tr class="text-sm bg-dark-gray">
+                        <th>Word</th>
+                        <th>Compound Type</th>
+                        <th>Derived From</th>
+                    </tr>
+                    <tr>
+                        <td class="whitespace-nowrap">smauhl auhlerleohl</td>
+                        <td>Open</td>
+                        <td>Water + Eater</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="info-table overflow-auto mb-2">
+                <p class="text-lg font-bold mb-1 -mt-1">Contractions</p>
+                <table>
+                    <tr class="text-sm bg-dark-gray">
+                        <th>Word</th>
+                        <th>Meaning</th>
+                        <th>Derived From</th>
+                    </tr>
+                    <tr>
+                        <td class="whitespace-nowrap">dtuhdt no ngonomih</td>
+                        <td
+                            >"You're welcome", "No problem", or "Nice to meet
+                            you"</td
+                        >
+                        <td
+                            >Have happy, give happy (dtuhdt nomih, ngom nomih)</td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="whitespace-nowrap">hlywo nywihp </td>
+                        <td>Summer</td>
+                        <td>time + hot + where (hlywo + nyw + [hlop]ihp)</td>
+                    </tr>
+                    <tr>
+                        <td class="whitespace-nowrap">hlywo nrlauihp</td>
+                        <td>Fall (season)</td>
+                        <td
+                            >time + goodbye + where (hlywo + nrlau + [hlop]ihp)</td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="whitespace-nowrap">hlywo hledte-poihp </td>
+                        <td>Winter</td>
+                        <td
+                            >time + cold + a lot + where (hlywo + hlede + po +
+                            [hlop]ihp)</td
+                        >
+                    </tr>
+                    <tr>
+                        <td class="whitespace-nowrap">hlywo dtesihp</td>
+                        <td>Spring</td>
+                        <td
+                            >time + life + where (hlywo + dtesihm + [hlop]ihp)</td
+                        >
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+</section>

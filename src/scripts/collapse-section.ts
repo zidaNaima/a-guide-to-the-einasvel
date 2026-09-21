@@ -10,7 +10,7 @@ document.addEventListener("astro:page-load", () => {
             toggles.forEach((t) => {
                 if (t && t.lastElementChild && t.nextElementSibling) {
                     t.lastElementChild.textContent = "+";
-                    t.nextElementSibling.classList.add("hidden");
+                    t.nextElementSibling.classList.add("!hidden");
                 }
             });
         });
@@ -18,14 +18,14 @@ document.addEventListener("astro:page-load", () => {
             toggles.forEach((t) => {
                 if (t && t.lastElementChild && t.nextElementSibling) {
                     t.lastElementChild.textContent = ndash;
-                    t.nextElementSibling.classList.remove("hidden");
+                    t.nextElementSibling.classList.remove("!hidden");
                 }
             });
         });
         toggles.forEach((t) => {
             t.addEventListener("click", () => {
                 if (t && t.lastElementChild && t.nextElementSibling) {
-                    t.nextElementSibling.classList.toggle("hidden");
+                    t.nextElementSibling.classList.toggle("!hidden");
                     t.lastElementChild.textContent =
                         t.lastElementChild.textContent == "+" ? ndash : "+";
                 }

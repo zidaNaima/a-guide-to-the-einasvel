@@ -1,7 +1,7 @@
 const TRIVIA_QUESTIONS = [
     {
         "question": "What makes the plants on Mikimoh a deep orange color?",
-        "hint": <>See the page on <a href=''>Mikimoh</a></>,
+        "hint": <>See the page on <a href='' target="_blank">Mikimoh</a></>,
         "options": [
             {
                 "text": "It's always Fall",
@@ -82,6 +82,29 @@ const TRIVIA_QUESTIONS = [
             }
         ],
         "fact": <>Naima <i>should</i> be spelled with an umlat over the i (as Na&iuml;ma), but the hospital I was born in didn't have that on their keyboard...</>
+    },
+    {
+        "question": <>What is the symbol used for the tooth/beak clacking sound (q') in the Extended International Phonetic Alphabet?</>,
+        "hint": <>See the second table on <a href="/language/naunohhloh#consonants" target="_blank">naunoh/hl/oh's consonants</a> which features its non-pulmonic consonants.</>,
+        "options": [
+            {
+                "text": <>t&#810;</>,
+                "isAnswer": false
+            },
+            {
+                "text": <>k&#664;</>,
+                "isAnswer": false
+            },
+            {
+                "text": "p",
+                "isAnswer": false
+            },
+            {
+                "text": <>&#685;</>,
+                "isAnswer": true
+            }
+        ],
+        "fact": <>The symbol for the bidental (two teeth) percussive (striking) is the bridged superscript and subscript <a href="https://en.wikipedia.org/wiki/Diacritic">diacritic</a> of a <a href="https://en.wikipedia.org/wiki/Dental_consonant">dental consonant</a>. </>
     }
 ]
 

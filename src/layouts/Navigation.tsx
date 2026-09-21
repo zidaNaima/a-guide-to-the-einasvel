@@ -135,6 +135,22 @@ const Navigation = ({ pathname }: NavigationProps) => {
                         {
                             name: "Phonology",
                             id: "phonology",
+                        },
+                        {
+                            name: "Morphology",
+                            id: "morphology",
+                        },
+                        {
+                            name: "Syntax",
+                            id: "syntax",
+                        },
+                        {
+                            name: "Writing System",
+                            id: "writing-system",
+                        },
+                        {
+                            name: "Numeral System",
+                            id: "numeral-system",
                         }
                     ]
                 }
