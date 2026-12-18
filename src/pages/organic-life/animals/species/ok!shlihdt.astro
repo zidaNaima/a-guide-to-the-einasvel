@@ -1,0 +1,91 @@
+---
+import Species from "./index.astro";
+import {
+    SpeciesBuildCard,
+    SpeciesMapCard,
+    SpeciesHeader
+} from "../../../../components/life/SpeciesInfoCards";
+import { LatinK } from "../../../../components/Constants";
+
+import { getLastUpdated } from "../../../../scripts/page-last-updated";
+// const pageLastUpdated = getLastUpdated(import.meta.url);
+const pageLastUpdated = "TODO";
+---
+
+<Species title="ok!shlihdt" pageLastUpdated={pageLastUpdated}>
+    <div class="section-header">
+        <SpeciesHeader
+        roman="o!shit"
+        ipa="ok\u01C1s\u026C\u026At\u032A"
+        client:load
+        >
+            <>Ok!shlihdt</>
+        </SpeciesHeader>
+
+        <p class="section-desc">
+            Ok!shlihdt are used by enaus<LatinK />hl to send messages to far off
+            villages. They draw them to dry areas using their hands to splash
+            into buckets of water, imitating the sound of the sea. They hold
+            fish out for them, and when they're close enough, slap various paint
+            colors on parts of their body as code for different things.
+        </p>
+    </div>
+
+    <section>
+        <SpeciesBuildCard
+            src="/ooyw.png"
+            alt="Blue creature with a mouse-like body, two red tails, and large black horns."
+            size="8ft without horns"
+            weight="900lbs"
+            lifespan="15-20 years"
+            habitat="In and around densely forested areas"
+        />
+
+        <SpeciesMapCard
+            src="/distMap.png"
+            alt="Distribution map for the ooywaudtyw species."
+            text="In and around densely forested areas"
+            client:load
+        />
+        <!-- to pass in a link like the StorySection page does, this file will need to be a .tsx file -->
+
+        <p class="font-bold text-lg block mb-2">Reputation</p>
+        <!-- TODO: add spacing and ul formatting -->
+        <p>
+            They typically travel in groups of 1000-4000 and move as a sort of
+            hivemind. It is highly advised to not attack an Ok°s/hl/ihd. They
+            are blind and weak, but in their large numbers their sharp beaks can
+            do mass amounts of damage.
+        </p>
+        <ul class="ul">
+            <li>
+                They spend a majority of their lives in the air above water and
+                rarely land. They are a yellowish-grey in color to camoflauge
+                into the color of the sky when viewed at from below by fish.
+            </li>
+            <li>
+                Their path through the land never changes, and they rarely move
+                away from the exact trail, only changing occasionally or with
+                the seasons so prey don't become sparse.
+            </li>
+            <li>
+                They tuck their necks into their bodies during flight to
+                increase their aerodynamics and keep their neck muscles from
+                straining.
+            </li>
+            <li>
+                They don't have eyes, but the black areas on their head work as
+                sensors to determine night and day by sensing the suns light and
+                heat.
+            </li>
+            <li>
+                The sacks on their faces work to sense the environment around
+                them using echolocation from the high pitched chirps they
+                constantly let out. This allows them to stay in the same ordered
+                group and on the same path.
+            </li>
+        </ul>
+
+        <div class="clear-both"></div>
+    </section>
+</Species>

@@ -3,27 +3,34 @@ import Species from "./index.astro";
 import {
     SpeciesBuildCard,
     SpeciesMapCard,
+    SpeciesHeader
 } from "../../../../components/life/SpeciesInfoCards";
 
 import { getLastUpdated } from "../../../../scripts/page-last-updated";
-const pageLastUpdated = getLastUpdated(import.meta.url);
+// const pageLastUpdated = getLastUpdated(import.meta.url);
+const pageLastUpdated = "TODO";
 ---
 
-<Species title="Ooheihaudeih" pageLastUpdated={pageLastUpdated}>
-    <div class="section-header text-font-secondary">
-        <p>Ooheihaudeih</p>
-        <hr />
+<Species title="ooywaudtyw" pageLastUpdated={pageLastUpdated}>
+    <div class="section-header">
+        <SpeciesHeader
+        roman="Oyaty"
+        ipa="u\u0264\u031E\u0254t\u032A\u0264\u031E"
+        >
+            <>Ooywaudtyw</>
+        </SpeciesHeader>
+        
         <p class="section-desc">
             Built like a bison and as common as deer, many folklore tales
-            revolve around Ooheihaudeih due to their uncomfortably dexterous
-            hands and uncanny resemblance to an Enausq'/hl/ face. In the dark,
-            it is an unwelcome sight.
+            revolve around ooywaudtyw due to their uncomfortably dexterous hands
+            and uncanny resemblance to an enausq'/hl/ face. In the dark, it is
+            an unwelcome sight.
         </p>
     </div>
 
     <section>
         <SpeciesBuildCard
-            src="/ooheih.png"
+            src="/ooyw.png"
             alt="Blue creature with a mouse-like body, two red tails, and large black horns."
             size="8ft without horns"
             weight="900lbs"
@@ -33,7 +40,7 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
 
         <SpeciesMapCard
             src="/distMap.png"
-            alt="Distribution map for the Ooheihaudeih species."
+            alt="Distribution map for the ooywaudtyw species."
             text="In and around densely forested areas"
             client:load
         />

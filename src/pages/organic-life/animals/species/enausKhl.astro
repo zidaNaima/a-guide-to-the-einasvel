@@ -1,0 +1,74 @@
+---
+import Species from "./index.astro";
+import {
+  SpeciesBuildCard,
+  SpeciesMapCard,
+  SpeciesHeader,
+} from "../../../../components/life/SpeciesInfoCards";
+import { LatinK } from "../../../../components/Constants";
+
+import { getLastUpdated } from "../../../../scripts/page-last-updated";
+// const pageLastUpdated = getLastUpdated(import.meta.url);
+const pageLastUpdated = "TODO";
+---
+
+<Species title="enaus\uA7B0hl" pageLastUpdated={pageLastUpdated}>
+  <div class="section-header">
+    <SpeciesHeader
+    roman="enaskh"
+    ipa="in\u0254s\u02AD\u026C"
+    client:load
+    >
+      <>Enaus<LatinK/>hl</>
+    </SpeciesHeader>
+
+    <p class="section-desc">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum odit ex
+      similique ipsa laborum aliquid provident nisi velit, itaque nostrum
+      suscipit exercitationem soluta? Quae nobis distinctio aperiam saepe
+      expedita aut, doloremque ex neque ea itaque sunt eius tempore mollitia! Ad
+      sit iste, velit assumenda vero est minus adipisci aliquid facilis.
+    </p>
+  </div>
+
+  <section>
+    <SpeciesBuildCard
+      src="/fight.png"
+      alt="Two Einasvel fighting over a piece of fish. The one in front is in a threatening attack position. A map of the world is behind them."
+      size="8ft"
+      weight="200lbs"
+      lifespan="60 years"
+      habitat="Hollow Paupuh trees in humid deserts"
+    />
+
+    <SpeciesMapCard
+      src="/distMap.png"
+      alt="Distribution map for the enausKhl species."
+      text="In and around densely forested areas"
+      client:load
+    />
+    <!-- to pass in a link like the StorySection page does, this file will need to be a .tsx file -->
+
+    <p class="font-bold text-lg block mb-2">Sex and Reproduction</p>
+    <p class="mb-2">
+      A third gender C can exist for enausKhl who contain no sexual reproductive
+      organs but contain the means to produce "milk"
+    </p>
+    <p class="mb-2">
+      Despite the fact that the word "female" originated from the
+      proto-indo-european word dʰeh₁-m̥h₁n-éh₂ meaning "one who breastfeeds", for
+      the sake of simplicity I will refer to enausKhl who posess the larger
+      gamete we refer to as eggs as female and the enausKhl who posess no sexual
+      genitalia as [licafule] (although, if milk DOES contain gametes of some
+      sort, unihhluh WOULD be sexual genitalia!).
+    </p>
+    <p>
+      The word [licafule] comes from the latin roots lac (milk) + ferre (to
+      carry) + culus (diminutive/singular) lacifus + culus lacifuscle licafule
+      this pattern follows the evolution of the world male as mer -- meryos --
+      mas -- masculus ... PLEASE fact check this source for accuracy lmao
+    </p>
+
+    <div class="clear-both"></div>
+  </section>
+</Species>
