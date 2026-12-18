@@ -6,6 +6,6 @@ export const Chrysaora = () => {
 
 export const LatinK = () => {
     return (
-        <div className="rotate-180 inline-block uppercase"><span>K</span></div>
+        <span className="rotate-180 inline-block uppercase">K</span>
     )
 }

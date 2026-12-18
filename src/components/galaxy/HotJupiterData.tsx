@@ -24,7 +24,7 @@ const HotJupiterData = () => {
                     </div>
                 </section>
 
-                <img src="/hotJup.png" alt="Gray-toned gas giant with a lighter stripe throught the middle." className="border border-off-white size-50 float-left mr-2 my-2" />
+                <img src="/hotJup.png" alt="Gray-toned gas giant with a lighter stripe throught the middle." className="border border-off-white size-50 float-left mr-4 my-2" />
                 <p>
                     <a href="">This is a Link</a> Lorem ipsum, dolor sit amet consectetur adipisicing elit.
                     Inventore adipisci obcaecati quas sit, aut porro, accusamus
@@ -37,7 +37,7 @@ const HotJupiterData = () => {
                     reiciendis.
                 </p>
                 <div className="clear-both" />
-                <div className="size-comp float-right ml-2 my-2">
+                <div className="size-comp float-right ml-4 my-2">
                     <img src="/hotJupComp.png" alt="Hot Jupiter next to Jupiter" />
                     <p>Size comparison of Hot Jupiter with Jupiter</p>
                 </div>

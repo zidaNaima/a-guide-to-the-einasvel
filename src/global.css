@@ -450,6 +450,24 @@ nav li:hover ul {
     color: red;
 }
 
+.ul, .ol {
+    /* padding instead of margin to handle images loating to left */
+    padding-left: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.ul {
+    list-style-type: disc;
+}
+
+.ol {
+    list-style-type: decimal;
+}
+
 .page-title {
     font-size: 24px;
     font-weight: bold;
@@ -547,6 +565,7 @@ footer a {
         border: 1px solid var(--color-font-secondary);
     }
 
+    /* different from .ol class styling */
     ol {
         margin-left: 16px;
         list-style-type: decimal;
@@ -561,6 +580,11 @@ footer a {
     a:hover {
         text-decoration: underline;
     }
+}
+
+/* font change for the ipa symbols which may need to be stacked */
+.info-table table a, .arial {
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .info-table-no-wrap {

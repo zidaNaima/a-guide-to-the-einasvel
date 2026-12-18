@@ -67,8 +67,8 @@ const Trivia = () => {
 
     return (
         <>
-            <section className="flex flex-col self-end text-sm p-6 bg-off-white rounded-[8px]">
-                <div className=" w-full max-w-250 m-auto link-on-light underline-link">
+            <section className="max-w-250 m-auto flex flex-col self-end text-sm p-6 bg-off-white rounded-[8px]">
+                <div className=" w-full max-w-200 m-auto link-on-light underline-link">
 
                     {!gameOver ?
                         <>
