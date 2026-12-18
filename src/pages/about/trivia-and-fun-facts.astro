@@ -1,6 +1,7 @@
 ---
 import About from "./index.astro";
 import Trivia from "../../components/about/Trivia";
+import { DauhlSummary } from "../../components/PopUpSummary";
 
 import { getLastUpdated } from "../../scripts/page-last-updated";
 const pageLastUpdated = getLastUpdated(import.meta.url);
@@ -24,7 +25,7 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
         <p>Fun Facts</p>
         <hr />
     </div>
-    <section class="flex flex-col gap-4 text-font">
+    <section class="flex flex-col gap-4 text-font link-on-dark underline-link">
         <div>
             <p class="text-lg font-bold mb-2">
                 1. The Origins of Island Shapes and Names
@@ -43,20 +44,23 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
                 delicious, and when I saw the remnants of my meal, I decided two
                 things:
             </p>
-            <ul class="my-2 pl-4">
-                <li>1. This would be a super cool shape for a continent</li>
+            <ol class="ol">
+                <li>This would be a super cool shape for a continent</li>
                 <li>
-                    2. I must remember this meal forever by naming said
+                    I must remember this meal forever by naming said
                     continent after it
                 </li>
-            </ul>
+            </ol>
             <p class="mb-2">
                 And so, the spill of vinegar and oil became Sohq'authuh, names
-                after the "Foccacia" bread, and Dau/hl/saumik&deg; (which I
-                designed based on the foam in my empty mug of coffee) was named
-                after the "Balsamic" vinegar. The coffee cup also helped design two other continents which have since been removed from the design.
+                after the "Foccacia" bread, and&nbsp;
+                <DauhlSummary client:visible/>
+                &nbsp;(which I designed based on the foam in my empty mug of coffee)
+                was named after the "Balsamic" vinegar. The coffee cup also helped
+                design two other continents which have since been removed from the
+                design.
             </p>
-            <p>Unfortunately, La Fontana Caffee is now closed.</p>
+            <p>Unfortunately, La Fontana Caffe is now closed.</p>
             <div class="clear-both"></div>
         </div>
 
