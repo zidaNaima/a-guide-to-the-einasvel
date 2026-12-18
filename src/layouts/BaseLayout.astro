@@ -5,6 +5,7 @@ import Navigation from "./Navigation";
 const { title, pageLastUpdated } = Astro.props;
 import siteLastUpdated from "../scripts/site-last-updated";
 import Settings from "../components/Settings";
+import { LatinK } from "../components/Constants";
 ---
 
 <script src="../scripts/default-page-tabs.ts"></script>
@@ -87,54 +88,47 @@ import Settings from "../components/Settings";
 		</main>
 
 		<footer
-			class="bg-secondary px-15 md:px-25 pt-16 pb-8"
+			class="bg-secondary px-15 lg:px-25 pt-16 pb-8"
 		>
 			<section
-				class="flex flex-col md:flex-row justify-between text-sm mb-8 gap-10 max-w-250 m-auto"
+				class="flex flex-col lg:flex-row justify-between text-sm mb-8 gap-10 max-w-250 m-auto"
 			>
 				<div>
-					Interactive guide of the fictional Enausq'/hl/ (Einasvel)
-					species and Mk°mih'oh (Mikimoh) planet. Einasvel and
-					Enausq'/hl/ are used interchangeably throughout this site.
+					Interactive guide of the fictional enaus<LatinK/>hl (einasvel)
+					species and the planet Mk!mih' o. Einasvel and
+					enaus<LatinK/>hl are used interchangeably throughout this site.
 					<br />
 					<br />
-					Note: This site looks best on larger screens
+					Note: This site looks best on larger screens.
 				</div>
 
-				<div
-					class="flex flex-wrap md:flex-nowrap justify-between gap-10"
-				>
-					<div class="flex flex-col">
+				<div class="flex flex-wrap lg:flex-nowrap justify-between gap-10">
+					<div class="flex flex-col w-max">
 						<p class="font-bold mb-2">Resources</p>
-						<a
-							href="https://www.figma.com/"
-							target="_blank"
-							rel="noopener noreferrer">Figma</a
-						>
+						<a href="https://www.youtube.com/watch?v=imFQnNvrajY" target="_blank" rel="noopener noreferrer">JayChoken's Planet Maker</a>
+						<a href="https://youtube.com/playlist?list=PLduA6tsl3gyiX9fFJHi9qqq4RWx-dIcxO&si=UwL6q1oXYLkdjd1J" target="_blank" rel="noopener noreferrer">Artifexian's Worldbuilders Log</a>
+						<a href="https://www.blender.org/" target="_blank" rel="noopener noreferrer">Blender</a>
+						<a href="https://www.figma.com/" target="_blank" rel="noopener noreferrer">Figma</a>
 					</div>
-					<div class="flex flex-col">
+					<div class="flex flex-col w-max">
 						<p class="font-bold mb-2">References</p>
-						<a
-							href="https://www.youtube.com/@Artifexian"
-							target="_blank"
-							rel="noopener noreferrer">Artifexian</a
-						>
-						<a
-							href="https://www.youtube.com/@Biblaridion"
-							target="_blank"
-							rel="noopener noreferrer">Biblaridion</a
-						>
+						<a href="https://www.youtube.com/@Artifexian" target="_blank" rel="noopener noreferrer">Artifexian</a>
+						<a href="https://www.youtube.com/@Biblaridion" target="_blank" rel="noopener noreferrer">Biblaridion</a>
+						<a href="https://humanorigins.si.edu/evidence/human-family-tree" target="_blank" rel="noopener noreferrer">The Smithsonian</a>
+						<a href="https://en.wikipedia.org/wiki/Ant" target="_blank" rel="noopener noreferrer">Wikipedia</a>
 					</div>
-					<div class="flex flex-col">
-						<p class="font-bold mb-2">Inspirations</p><a
-							href="https://www.instagram.com/milesr.exobio/"
-							target="_blank"
-							rel="noopener noreferrer">Milesr.exbio</a
-						>
+					<div class="flex flex-col w-max">
+						<p class="font-bold mb-2">Similar Projects</p>
+						<a href="https://www.youtube.com/@JayChokenOfficial/" target="_blank" rel="noopener noreferrer">JayChoken Worldbuilding</a>
+						<a href="https://www.instagram.com/milesr.exobio/" target="_blank" rel="noopener noreferrer">Milesr.exbio</a>
+						<a href="https://youtube.com/playlist?list=PLduA6tsl3gyiX9fFJHi9qqq4RWx-dIcxO&si=UwL6q1oXYLkdjd1J" target="_blank" rel="noopener noreferrer">Artifexian's Worldbuilders Log</a>
 					</div>
 				</div>
 			</section>
+
 			<p class="text-xs w-full text-center">
+				No AI was used in the creation of any part of this website, the information, or the art.
+				<br>
 				All rights reserved. Do not copy or distribute without
 				permission.
 				<br />
