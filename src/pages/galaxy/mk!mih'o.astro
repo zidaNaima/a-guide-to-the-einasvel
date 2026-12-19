@@ -2,8 +2,7 @@
 import Galaxy from "./index.astro";
 
 import { getLastUpdated } from "../../scripts/page-last-updated";
-// const pageLastUpdated = getLastUpdated(import.meta.url);
-const pageLastUpdated = "TODO";
+const pageLastUpdated = getLastUpdated(import.meta.url);
 ---
 
 <Galaxy title="Mk!mih' o" pageLastUpdated={pageLastUpdated}>

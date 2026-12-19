@@ -25,7 +25,7 @@ document.addEventListener("astro:before-preparation", (event) => {
         case (targetPath === "/society"): {
             event.preventDefault();
             const newPath =
-                sessionStorage.getItem("societyPgTab") || "/society/enausq'hl";
+                sessionStorage.getItem("societyPgTab") || "/society/enausKhl";
             navigate(newPath);
         }
             break;
@@ -33,7 +33,7 @@ document.addEventListener("astro:before-preparation", (event) => {
         case (targetPath === "/language"): {
             event.preventDefault();
             const newPath =
-                sessionStorage.getItem("langPgTab") || "/language/naunohhloh";
+                sessionStorage.getItem("langPgTab") || "/language/naunohlo";
             navigate(newPath);
         }
             break;

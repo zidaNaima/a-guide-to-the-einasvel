@@ -1,3 +1,5 @@
+import { LatinK } from "../components/Constants";
+
 const TRIVIA_QUESTIONS = [
     {
         "question": "What makes the plants on Mikimoh a deep orange color?",
@@ -38,7 +40,7 @@ const TRIVIA_QUESTIONS = [
         "fact": "Option d is the correct one"
     },
     {
-        "question": "Which of these animals is NOT a predator of the Enausq/hl/?",
+        "question": "Which of these animals is NOT a predator of the enaus\uA7B0hl?",
         "hint": "They're not cannibals",
         "options": [
             {
@@ -84,8 +86,8 @@ const TRIVIA_QUESTIONS = [
         "fact": <>Naima <i>should</i> be spelled with an umlat over the i (as Na&iuml;ma), but the hospital I was born in didn't have that on their keyboard...</>
     },
     {
-        "question": <>What is the symbol used for the tooth/beak clacking sound (q') in the Extended International Phonetic Alphabet?</>,
-        "hint": <>See the second table on <a href="/language/naunohhloh#consonants" target="_blank">naunoh/hl/oh's consonants</a> which features its non-pulmonic consonants.</>,
+        "question": <>What is the symbol used for the tooth/beak clacking sound (<LatinK/>) in the Extended International Phonetic Alphabet?</>,
+        "hint": <>See the second table on <a href="/language/naunohlo#consonants" target="_blank">naunohlo's consonants</a> which features its non-pulmonic consonants.</>,
         "options": [
             {
                 "text": <>t&#810;</>,

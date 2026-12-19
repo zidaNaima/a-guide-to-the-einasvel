@@ -1,7 +1,6 @@
 const HotJupiterData = () => {
     return (
         <>
-            {/* <!-- TODO: navigate to id --> */}
             <div id="hot-jupiter" className="mb-4">
                 <div className="text-lg font-bold mb-4">
                     <p>Planet Data</p>
@@ -9,7 +8,6 @@ const HotJupiterData = () => {
                 </div>
 
                 <section className="flex gap-3 mb-4">
-                    {/* flex flex-col sm:flex-row md:flex-col xl:flex-row gap-0 sm:gap-3 md:gap-0 xl:gap-3 mb-4 */}
                     <div className="galaxy-table flex-1">
                         <p><span className="font-bold">Data: </span>Lorem ipsum</p>
                         <p><span className="font-bold">Data: </span>Lorem ipsum dolor sit amet.</p>

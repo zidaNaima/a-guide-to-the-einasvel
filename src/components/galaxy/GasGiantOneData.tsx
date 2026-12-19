@@ -1,7 +1,6 @@
 const GasGiantOne = () => {
     return (
         <>
-            {/* <!-- TODO: navigate to id --> */}
             <div id="gas-giant-one" className="mb-4">
                 <div className="text-lg font-bold mb-4">
                     <p>Planet Data</p>

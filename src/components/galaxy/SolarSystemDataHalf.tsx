@@ -73,7 +73,7 @@ const SolarSystemDataHalf = () => {
             <div className="flex flex-col h-full">
                 <div className="overflow-y-auto pr-4">
                     <section className="relative mb-2">
-                        <img src="/solarSystemPlanets.png" alt="Fourteen main planetary bodies of a solar system shown with various designs and sizes." className="w-full object-cover" />
+                        <img src="/solarSystemPlanets.png" alt="Thirteen main planetary bodies of a solar system shown with various designs and sizes." className="w-full object-cover" />
 
                         <div className="absolute top-0 w-full">
                             <PlanetSelector planet="star" size="w-[58%]" position="left-[-50%] mt-[-7%]" />

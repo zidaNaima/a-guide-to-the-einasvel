@@ -101,8 +101,8 @@ const Navigation = ({ pathname }: NavigationProps) => {
             href: "/society",
             pages: [
                 {
-                    name: "Enausq'/hl/",
-                    path: "/enausq'hl",
+                    name: "Enaus\uA7B0hl",
+                    path: "/enausKhl",
                     sections: [
                         {
                             name: "The Individual Experience",
@@ -129,8 +129,8 @@ const Navigation = ({ pathname }: NavigationProps) => {
             href: "/language",
             pages: [
                 {
-                    name: "Naunoh/hl/oh",
-                    path: "/naunohhloh",
+                    name: "Naunohlo",
+                    path: "/naunohlo",
                     sections: [
                         {
                             name: "Phonology",

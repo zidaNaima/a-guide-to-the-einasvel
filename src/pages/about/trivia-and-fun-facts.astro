@@ -2,6 +2,7 @@
 import About from "./index.astro";
 import Trivia from "../../components/about/Trivia";
 import { DauhlSummary } from "../../components/PopUpSummary";
+import { LatinK } from "../../components/Constants";
 
 import { getLastUpdated } from "../../scripts/page-last-updated";
 const pageLastUpdated = getLastUpdated(import.meta.url);
@@ -13,7 +14,7 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
         <hr />
         <p class="section-desc">
             How much have you learned? Let's check and see with this trivia
-            quiz! Good luck, or should I say "soohm /hl/ihmaud eihne ihd
+            quiz! Good luck, or should I say "soom hlihmaudt ywne ihdt
             dohth"...
         </p>
     </div>
@@ -32,12 +33,12 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
             </p>
             <img
                 src="/sohcoffeeuh.png"
-                alt="Photograph of a plate of balsamic vinegar and oil that resembles the shape of the continent Sohq'authuh."
+                alt="Photograph of a plate of balsamic vinegar and oil that resembles the shape of the continent So\uA7B0aurluh."
                 class="size-35 sm:size-50 object-cover float-right ml-4 mb-1"
             />
             <p>
                 Back in July of 2023, I first started working on the design of
-                the planet Mk&deg;mih' oh, and on one particular day, I decided
+                the planet Mk!mih' o, and on one particular day, I decided
                 to try local coffee shop I hadn't been to yet. La Fontana Caffe
                 had an item on the menu &ndash; $5.00 Foccacia Bread with olive
                 oil and balsamic &ndash; that I decided to try. The food was
@@ -52,7 +53,7 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
                 </li>
             </ol>
             <p class="mb-2 inline">
-                And so, the spill of vinegar and oil became Sohq'authuh, names
+                And so, the spill of vinegar and oil became So<LatinK/>aurluh, names
                 after the "Foccacia" bread, and&nbsp;
                 <DauhlSummary client:visible/>
                 &nbsp;(which I designed based on the foam in my empty mug of coffee)
@@ -69,21 +70,21 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
             <div class="flex flex-col gap-2">
                 <p>
                     This section will also answer the question "Why are Einasvel
-                    and Enausq'/hl/ used interchangeably?"
+                    and Enaus<LatinK/>hl used interchangeably?"
                 </p>
                 <p>
                     Funny story, because I'm completely terrible at naming
                     things, I was stuck on what to call this species at first. I
-                    eventually spotted a thing of Vaseline on my desk and
+                    eventually spotted a thing of vaseline on my desk and
                     resorted to rearranging the letters until I came up with
-                    Einasvel. After later creating the language and sounds, I
-                    translated it into the closest thing, Enausq'/hl/, which is
+                    "Einasvel". After later creating the language and sounds, I
+                    translated it into the closest thing, Enaus<LatinK/>hl, which is
                     why you see those words used interchangeably throughout this
                     site!
                 </p>
                 <p>
-                    A similar reasoning is used for Mikimoh and Mk&deg;mih' oh,
-                    although in this case, the proper spelling "Mk&deg;mih' oh"
+                    A similar reasoning is used for Mikimoh and Mk!mih' o,
+                    although in this case, the proper spelling "Mk!mih' o"
                     was actually created first, and Mikimoh was only created
                     after as a way for the planets name to be pronounced easily
                     using sounds more familiar to humans.
