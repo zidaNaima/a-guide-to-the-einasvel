@@ -5,25 +5,25 @@ const SiteSummary = () => {
     const pages = [
         {
             page: "Galaxy",
-            desc: "Learn information on the climate and orbit of Mk°mih'oh.",
+            desc: "Learn information on the climate and orbit of Mk!mih' o.",
             link: "/galaxy",
             src: "/map.png"
         },
         {
             page: "Organic Life",
-            desc: "Learn about the plants and animals that live on the planet Mk°mih'oh.",
+            desc: "Learn about the plants and animals that live on the planet Mk!mih' o.",
             link: "/organic-life",
             src: "/waterEater.png"
         },
         {
             page: "Society",
-            desc: "Learn about the Einasvel culture and the makeup of their anatomy. Read about beliefs, clothing, and hunting practices.",
+            desc: "Learn about the einasvel culture and the makeup of their anatomy. Read about beliefs, clothing, and hunting practices.",
             link: "/society",
             src: "/fight.png"
         },
         {
             page: "Language",
-            desc: "Learn about the Naunoh/hl/oh language, listen to its sounds, and translate your own sentences.",
+            desc: "Learn about the Naunohlo language, listen to its sounds, and translate your own sentences.",
             link: "/language",
             src: "/numbers.png"
         },
@@ -56,7 +56,8 @@ const SiteSummary = () => {
             <section className="grid grid-cols-3 md:flex md:h-40 lg:h-80 gap-4">
                 {
                     pages.map((p) => (
-                        <div key={p.page} className="flex-1 cursor-pointer shadow-md shadow-shadow hover:font-semibold" onClick={() => { handleClick(p) }}>
+                        <div key={p.page} className="relative flex-1 cursor-pointer shadow-md shadow-shadow hover:font-semibold" onClick={() => { handleClick(p) }}>
+                            {p.page == page && <div className="absolute w-full h-32 lg:h-68 bg-linear-to-t from-off-white to-20% to-transparent"/>}
                             <img
                                 src={p.src}
                                 className="w-full h-32 lg:h-68 object-cover"

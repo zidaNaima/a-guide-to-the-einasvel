@@ -533,13 +533,16 @@ footer a {
 }
 
 .galaxy-table p:nth-of-type(odd) {
-    background-color: #1E1E1E;
+    /* #1E1E1E */
+    background-color: rgb(30, 30, 30, 0.75);
 }
 
 .size-comp {
     font-size: var(--text-xs);
     width: 150px;
     border: 1px solid var(--color-off-white);
+    /* same color as galaxy-table */
+    background-color: rgb(30, 30, 30, 0.75);
 
     p {
         padding: 4px;

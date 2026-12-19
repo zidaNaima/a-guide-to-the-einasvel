@@ -9,7 +9,7 @@ document.addEventListener("astro:before-preparation", (event) => {
             event.preventDefault();
             // switch to saved entry page or default entry page
             const newPath =
-                sessionStorage.getItem("galaxyPgTab") || "/galaxy/mk'mih'oh";
+                sessionStorage.getItem("galaxyPgTab") || "/galaxy/mk!mih'o";
             navigate(newPath);
         }
             break;

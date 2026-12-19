@@ -62,7 +62,7 @@
         "src": "/livingRoom.png",
         "alt": "Drawing of two characters (Hubert and Tobias) sitting on a couch in their living room while a young girl (Eleanor) marches through the front door, soaked and carrying a large stick.",
         "tags": [
-            "Gallery Only"
+            "About Me"
         ]
     },
     {
@@ -195,7 +195,7 @@
     },
     {
         "name": "Hot Jupiter",
-        "src": "/hotJup.png",
+        "src": "/planetHotJup.png",
         "alt": "Gray-toned gas giant with a lighter stripe throught the middle.",
         "tags": [
             "Galaxy"
@@ -260,7 +260,7 @@
     {
         "name": "Tobias Walk Cycle",
         "src": "/tobiasWalk.gif",
-        "alt": "Grainy animation of a man with scrap-parts prosthetic arms wearing only jeans walking slowly with a slouch.",
+        "alt": "Grainy animation of a man with scrap-part prosthetic arms wearing only jeans walking slowly with a slouch.",
         "tags": [
             "About Me"
         ]

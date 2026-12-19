@@ -148,7 +148,7 @@ const CharacterAccordion = () => {
                 carousel={<Carousel uniqueId="c-tobias" images={[
                     { "src": "/tobias.png", "alt": "Character collage of a man with tan skin, no arms, a facial wound exposing teeth, and dirty, matted hair." },
                     {
-                        "src": "/tobiasWalk.gif", "alt": "Grainy animation of a man with scrap-parts prosthetic arms wearing only jeans walking slowly with a slouch."
+                        "src": "/tobiasWalk.gif", "alt": "Grainy animation of a man with scrap-part prosthetic arms wearing only jeans walking slowly with a slouch."
                     }
                 ]} />}
                 summary={<p>Many things can be said about Tobias, and if they're not from Hubert or Maukkohd, they're all negative. He's a rude, pessimistic misanthrope with a terrible slouch and even worse temper tantrums. He also may or may not be a serial killer; One that's not widely known due to a morally questionable agreement with the Chief of Police.</p>}

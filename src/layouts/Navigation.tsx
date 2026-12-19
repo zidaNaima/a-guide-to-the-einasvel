@@ -31,8 +31,8 @@ const Navigation = ({ pathname }: NavigationProps) => {
             href: "/galaxy",
             pages: [
                 {
-                    name: "Mk°mih'oh",
-                    path: "/mk'mih'oh",
+                    name: "Mk!mih' o",
+                    path: "/mk!mih'o",
                     sections: [
                         {
                             name: "Planet Data",
@@ -57,8 +57,8 @@ const Navigation = ({ pathname }: NavigationProps) => {
                             id: "?body=hot-jupiter",
                         },
                         {
-                            name: "Mk°mih' oh",
-                            id: "?body=mkmihoh",
+                            name: "Mk!mih'  o",
+                            id: "?body=mk!mih'o",
                         },
                         {
                             name: "Rocky",

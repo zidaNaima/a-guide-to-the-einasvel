@@ -2,35 +2,38 @@
 import Galaxy from "./index.astro";
 
 import { getLastUpdated } from "../../scripts/page-last-updated";
-const pageLastUpdated = getLastUpdated(import.meta.url);
+// const pageLastUpdated = getLastUpdated(import.meta.url);
+const pageLastUpdated = "TODO";
 ---
 
-<Galaxy title="Mk°mih'oh" pageLastUpdated={pageLastUpdated}>
+<Galaxy title="Mk!mih' o" pageLastUpdated={pageLastUpdated}>
 	<div class="section-header text-font">
 		<!-- id goes below instead -->
-		<p>The Planet Mk°mih'oh</p>
+		<p>The Planet Mk!mih' o</p>
 		<hr />
 	</div>
 
 	<section
-		class="relative bg-[#1E1E1E] flex flex-col text-off-white h-300 md:h-[90vh] link-on-dark underline-link"
+		class="relative bg-[#1E1E1E] bg-[url(/stars.jpg)] bg-cover flex flex-col text-off-white h-300 md:h-[90vh] link-on-dark underline-link"
 	>
 		<div class="z-2 md:w-[60%] md:ml-[40%] p-4 md:bg-black/25">
 			<div
 				class="font-serif text-4xl sm:text-7xl md:text-4xl lg:text-7xl uppercase mb-4 text-center"
 			>
-				Mk&deg;mih' oh
+				Mk!mih' o
 			</div>
 		</div>
 
 		<section
-			class="z-1 md:absolute w-full aspect-square md:h-full text-center flex flex-col justify-center"
+			class="z-1 md:absolute max-w-full max-h-full md:max-w-[50%] aspect-square md:h-full text-center flex flex-col justify-center"
 		>
-			3D Model goes here
+			<!-- TODO: 3D Model goes here -->
+			<div class="aspect-square bg-orange-800 rounded-full m-6"></div>
+			<p class="p-2 text-xs z-2 text-left -mt-8 md:mt-12">Photo: <a target="_blank" href="https://wallpaperscraft.com/download/stars_sky_starry_sky_365022/3840x2400">Thomas Wensing</a> (CC BY-SA)</p>
 		</section>
 
 		<section
-			class="z-2 overflow-y-auto md:w-[60%] md:ml-[40%] p-4 bg-black/25"
+			class="overflow-y-auto z-2 md:w-[60%] md:ml-[40%] pt-4 px-4 mb-4 bg-black/25"
 		>
 			<div class="mb-4">
 				<div id="planet-data" class="text-lg font-bold mb-4">
@@ -99,5 +102,7 @@ const pageLastUpdated = getLastUpdated(import.meta.url);
 				</p>
 			</div>
 		</section>
+		<!-- bottom spacing -->
+		<div class="h-8 md:w-[60%] md:ml-[40%] -mt-4 bg-black/25"></div>
 	</section>
 </Galaxy>
